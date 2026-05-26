@@ -1,0 +1,12 @@
+{
+  "electron": {
+    "version": "1.0.0",
+    "url": "",
+    "changelog": "Versao inicial - Wallhack, ESP, Bhop, Radar V2"
+  },
+  "kernel": {
+    "version": "1.0.0",
+    "url": "",
+    "changelog": "Versao inicial - Driver Ring0 + Radar standalone"
+  }
+}
